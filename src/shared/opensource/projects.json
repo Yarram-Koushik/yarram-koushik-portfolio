@@ -45,28 +45,28 @@
       ]
     },
     {
-  "id": "R_kgDOAstroSage",
-  "name": "AstroSage Call Center Performance Analysis",
-  "createdAt": "2026-07-31T00:00:00Z",
-  "url": "https://github.com/Yarram-Koushik/AstroSage-Call-Center-Analysis",
-  "description": "📊 End-to-end Excel Data Analytics project analyzing call center operations using Pivot Tables, KPI Dashboards, Charts, Data Cleaning and Business Insights to optimize customer satisfaction and operational efficiency.",
-  "isFork": false,
-  "languages": [
-    {
-      "name": "Microsoft Excel",
-      "iconifyClass": "vscode-icons:file-type-excel"
+      "id": "R_kgDOAstroSage",
+      "name": "AstroSage Call Center Performance Analysis",
+      "createdAt": "2026-07-31T00:00:00Z",
+      "url": "https://github.com/Yarram-Koushik/AstroSage-Call-Center-Analysis",
+      "description": "📊 End-to-end Excel Data Analytics project analyzing call center operations using Pivot Tables, KPI Dashboards, Charts, Data Cleaning and Business Insights to optimize customer satisfaction and operational efficiency.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "Microsoft Excel",
+          "iconifyClass": "vscode-icons:file-type-excel"
+        },
+        {
+          "name": "Pivot Tables",
+          "iconifyClass": "mdi:table-large"
+        },
+        {
+          "name": "Dashboard",
+          "iconifyClass": "mdi:view-dashboard"
+        }
+      ]
     },
     {
-      "name": "Pivot Tables",
-      "iconifyClass": "mdi:table-large"
-    },
-    {
-      "name": "Dashboard",
-      "iconifyClass": "mdi:view-dashboard"
-    }
-  ]
-},
-{
       "id": "R_kgDOChinookSQL",
       "name": "Chinook Music Store SQL Data Analysis",
       "createdAt": "2026-09-28T00:00:00Z",
@@ -85,6 +85,28 @@
         {
           "name": "Data Analysis",
           "iconifyClass": "mdi:chart-bar"
+        }
+      ]
+    },
+    {
+      "id": "R_kgDOAmazonEcommerce",
+      "name": "Amazon E-Commerce SQL & Power BI Business Analysis",
+      "createdAt": "2026-11-11T00:00:00Z",
+      "url": "https://github.com/Yarram-Koushik/Amazon-Ecommerce-Analysis",
+      "description": "📦 End-to-end SQL & Power BI analytics project evaluating 113K+ Amazon customer transactions — featuring normalized composite value scoring, MoM/YoY growth trajectories, rolling category moving averages, and executive business insights.",
+      "isFork": false,
+      "languages": [
+        {
+          "name": "MySQL",
+          "iconifyClass": "logos:mysql"
+        },
+        {
+          "name": "Power BI",
+          "iconifyClass": "logos:microsoft-power-bi"
+        },
+        {
+          "name": "Data Analytics",
+          "iconifyClass": "mdi:chart-line"
         }
       ]
     }
